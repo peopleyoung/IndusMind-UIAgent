@@ -1,0 +1,5 @@
+# IndusMind 后端运行时依赖（开发/测试依赖见 requirements-dev.txt）
+numpy>=1.18,<2.0; python_version < "3.8"
+numpy>=1.21,<2.0; python_version >= "3.8"
+opencv-python>=4.5,<5.0
+websockets>=11.0,<12.0

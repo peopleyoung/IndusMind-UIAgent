@@ -1,0 +1,17 @@
+{
+  "project_file": "D:/path/to/recipe.improject",
+  "path_mappings": {
+    "H:/SES_Line_8_soft/weld_surface_soft_data_input": "testdata/images/weld_surface_soft_data_input",
+    "H:/SES_Line_8_soft/crown_surface_soft_data_input": "testdata/images/crown_surface_soft_data_input",
+    "H:/SES_Line_8_soft/outer_cylindrical_surface_A_test": "testdata/images/outer_cylindrical_surface_A_test"
+  },
+  "tcp": {
+    "host": "127.0.0.1",
+    "port": 5000
+  },
+  "openai": {
+    "base_url": "https://api.openai.com/v1",
+    "api_key": "",
+    "model": "gpt-4o-mini"
+  }
+}

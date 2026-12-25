@@ -1,0 +1,2 @@
+# 根目录便捷入口：开发与测试依赖
+-r backend/requirements-dev.txt

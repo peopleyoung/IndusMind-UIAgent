@@ -1,0 +1,6 @@
+# 后端开发与测试依赖（包含运行时依赖）
+-r requirements.txt
+
+pytest>=3.8,<8.0
+setuptools>=40.8.0,<68.0
+wheel>=0.34

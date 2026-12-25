@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node / frontend build
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Local env & secrets
+.env
+.env.local
+config/config.json
+config/config.local.json
+
+# Runtime-generated files
+uploaded_projects/
+data/
